@@ -23,3 +23,16 @@ Each question uses the same 4-point scale for responses. This scale has no neutr
 2. Infrequently (negative 1 score)
 3. Frequently (positive 1 score)
 4. Consistently (positive 2 score)
+
+### Notes
+* Agree a contract/agreement with the team on what the Health Check is, isn't and how it will and won't be used.
+* Keep responses anonymous.
+* Aggregate results (in most cases).
+
+### How to Use it
+* Run the Health Check regularly, but not too often to avoid survey fatigue.
+* As you collect more information, graph it to show trends and signals.
+* As a team completes the questions of a Health Check, it is possible to create useful averages using the responses, adding up the scores at a team level to generate a team overview, with hotspots and signals to investigate further. 
+* Make the results visible to the whole team (where practical and appropriate) - see Contract/Agreement.
+* It's also possible to review anonymous individual responses, but this should be approached with extreme caution and where there is a real material need. See Contract/Agreement.
+* The results and insights should be used to encourage conversations and insights. These should lead to improvements in the work and how the work is worked, as well as working environment. If you keep running the Health Check and nothing changes, or actions don't flow from it - stop doing it - it's become Theatre. 
