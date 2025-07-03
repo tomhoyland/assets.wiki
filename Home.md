@@ -28,6 +28,7 @@ Each question uses the same 4-point scale for responses. This scale has no neutr
 * Agree a contract/agreement with the team on what the Health Check is, isn't and how it will and won't be used.
 * Keep responses anonymous.
 * Aggregate results (in most cases).
+* Don't do it once and then never do it again. Do it for a while and learn things, or don't do it. A single data point is a dot, two data points are a line, three data points are the beginning of a story.
 
 ### How to Use it
 * Run the Health Check regularly, but not too often to avoid survey fatigue.
