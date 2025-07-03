@@ -1,9 +1,9 @@
-# A Collection of Useful Stuff
+# Team Healthcheck
 
-## Team Healthcheck
+## Overview
 These questions are adapted from Spotify’s original Squad Health Check. However, they’ve been updated and reworded to reduce assumptions about ways of working, preferred delivery styles, or particular tools and techniques. They’re designed to be inclusive, adaptable, and applicable to any delivery team, no matter the shape or setup.
 
-### Questions
+## Questions
 1. Supporting Each Other: We are consistently given the support needed to unblock work (both within and outside the Team).
 2. Teamwork - Within Team: The team is a place where everyone wants to work, to support one another, to share knowledge, and to solve problems together.
 3. Teamwork – External to Team: We work effectively with other Teams or Organisational Groups, and they support us in our work. 
@@ -24,13 +24,13 @@ Each question uses the same 4-point scale for responses. This scale has no neutr
 3. Frequently (positive 1 score)
 4. Consistently (positive 2 score)
 
-### Notes
+## Notes
 * Agree a contract/agreement with the team on what the Health Check is, isn't and how it will and won't be used.
 * Keep responses anonymous.
 * Aggregate results (in most cases).
 * Don't do it once and then never do it again. Do it for a while and learn things, or don't do it. A single data point is a dot, two data points are a line, three data points are the beginning of a story.
 
-### How to Use it
+## How to Use it
 * Run the Health Check regularly, but not too often to avoid survey fatigue.
 * As you collect more information, graph it to show trends and signals.
 * As a team completes the questions of a Health Check, it is possible to create useful averages using the responses, adding up the scores at a team level to generate a team overview, with hotspots and signals to investigate further. 
