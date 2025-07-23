@@ -37,3 +37,57 @@ Each question uses the same 4-point scale for responses. This scale has no neutr
 * Make the results visible to the whole team (where practical and appropriate) - see Contract/Agreement.
 * It's also possible to review anonymous individual responses, but this should be approached with extreme caution and where there is a real material need. See Contract/Agreement.
 * The results and insights should be used to encourage conversations and insights. These should lead to improvements in the work and how the work is worked, as well as working environment. If you keep running the Health Check and nothing changes, or actions don't flow from it - stop doing it - it's become Theatre. 
+
+
+# Heroes, Heroics, Leadership, Resiliency and Fragility
+*Adapted from a long Slack conversation on sustainable cultures.*
+
+## Overarching Thinking  
+Organisations should aspire to build teams, groups, and systems that are resilient - where anyone in a team feels empowered and comfortable stepping in to restore a product or service (should it fail), or to identify and take forward improvements. That shouldn’t make someone a ‘hero’ - just a good colleague in a good environment that enables and optimises for those behaviours.
+
+*Note: In this writing, Teams/Squads/Groups are interchangeable and often referred to as ‘systems’.*
+
+## The Problem with Heroic Leadership  
+A lot has been written about heroic leadership - its short-term benefits but long-term corrosive effects on teams and individuals.
+
+If a hero is needed to intervene and support a system, it may be a sign that the system itself has created conditions where a hero is required. This is usually a red flag.
+
+## Systems That Raise the Bar Too High  
+In these situations, the environment, behaviours, and capabilities may have raised the bar to such a height that only someone with specific traits, attributes, or skills can respond. Others may not feel able to step in - either because they lack confidence, feel they don’t have permission, or because the system doesn’t incentivise or reward them for doing so.
+
+This creates a reliance on the internal motivation of the ‘hero’, which can be complex in itself. It can also reduce knowledge sharing and skills diffusion, lowering team resilience and increasing the future need for a hero.
+
+## The Hidden Costs of Heroism  
+Being in that hero role places a lot of pressure on one person. Others expect them to respond. They expect it of themselves, too. While useful in edge cases, it can lead to strain, stress, and fatigue - especially when the expectation is sustained over time. It can also affect relationships within the team.
+
+Being seen as ‘the hero’ may even lead others to step back, reinforcing the dependency. And when the person in the hero role no longer wants to be the hero, it can create frustration, resentment, or other difficult dynamics - see the Drama Triangle for more on this, where a Rescuer becomes a Victim and/or a Persecutor.
+
+## When Heroism Helps  
+That said, heroism isn’t always a bad thing. In genuinely complex or chaotic situations - those well outside the team’s prior experience - a heroic intervention may be necessary. It can provide energy, focus, and an anchor point that is welcomed by the system and the situation.
+
+## When Heroism Becomes the Norm  
+But the real issue arises when the team or system repeatedly demands it. When the bar is so high that only someone with those heroic traits can get the job done, the system begins to suppress the broader capability of the team. Talent, experience, and innovation often go untapped.
+
+## Symptoms of a Struggling System  
+That’s a sign of a system that is hard to work within. It may be the result of:
+- too much process friction  
+- insufficient training or development  
+- limited autonomy  
+- poorly aligned incentives  
+- politics  
+- or constraints from outside the immediate system that limit the people within it  
+
+## TL;DR  
+Everyone in the team should feel able to step up - to be an 'amazing colleague', not a hero. Support, leadership, and improvement should be shared.
+
+And if you want to be a hero? Help create a system where you don’t need to be one.
+
+That means:
+- sharing knowledge and skills  
+- reducing friction  
+- encouraging and rewarding helpful, resilient behaviours  
+- asking: *What needs to happen for Person X to feel comfortable leading our response next time?*
+
+## Heroes Create Systems  
+There is still a place for heroic capability - but it should be just that: a capability, not an individual. When everyone feels they can step into that space when needed, and those experiences are shared back into the team, the team becomes the real hero.
+`
