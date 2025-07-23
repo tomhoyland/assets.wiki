@@ -1,7 +1,14 @@
 # Team Healthcheck
 
 ## Overview
-These questions are adapted from Spotify’s original Squad Health Check. However, they’ve been updated and reworded to reduce assumptions about ways of working, preferred delivery styles, or particular tools and techniques. They’re designed to be inclusive, adaptable, and applicable to any delivery team, no matter the shape or setup.
+These questions are adapted from Spotify’s original Squad Health Check. However, they’ve been updated and reworded to reduce assumptions about ways of working, preferred delivery styles, or particular tools and techniques. They’re designed to be inclusive, adaptable, and applicable to any delivery team, regardless of its shape or setup.
+
+## Response Scale
+Each question uses the same 4-point scale for responses. This scale has no neutral midpoint. That’s intentional. A forced choice helps teams surface where things are working - and where they’re not - so teams can have more meaningful conversations and focus on the signals of what's happening.
+1. Hardly ever (negative 2 score)
+2. Infrequently (negative 1 score)
+3. Frequently (positive 1 score)
+4. Consistently (positive 2 score)
 
 ## Questions
 1. Supporting Each Other: We are consistently given the support needed to unblock work (both within and outside the Team).
@@ -17,26 +24,24 @@ These questions are adapted from Spotify’s original Squad Health Check. Howeve
 11. Enjoyment: Our work is interesting, engaging, and suitably challenging.
 12. Easy to Deploy: Deploying is simple, safe, and mostly automated.
 
-### Response Scale
-Each question uses the same 4-point scale for responses. This scale has no neutral midpoint. That’s intentional. A forced choice helps teams surface where things are working - and where they’re not - so teams can have more meaningful conversations and focus on the signals.
-1. Hardly ever (negative 2 score)
-2. Infrequently (negative 1 score)
-3. Frequently (positive 1 score)
-4. Consistently (positive 2 score)
 
-## Notes
-* Agree a contract/agreement with the team on what the Health Check is, isn't and how it will and won't be used.
-* Keep responses anonymous.
-* Aggregate results (in most cases).
-* Don't do it once and then never do it again. Do it for a while and learn things, or don't do it. A single data point is a dot, two data points are a line, three data points are the beginning of a story.
-
-## How to Use it
+## Notes and Cautions
+* Before you get going, agree a Contract/Agreement with the team on what the Health Check is, what it isn't and how it will and won't be used.
+* Agree to keep responses anonymous.
+* Agree if you're going to go down to individual response levels results, or you'll always aggregate and average results.
 * Run the Health Check regularly, but not too often to avoid survey fatigue.
-* As you collect more information, graph it to show trends and signals.
-* As a team completes the questions of a Health Check, it is possible to create useful averages using the responses, adding up the scores at a team level to generate a team overview, with hotspots and signals to investigate further. 
+* Aggregate results (in most cases).
 * Make the results visible to the whole team (where practical and appropriate) - see Contract/Agreement.
-* It's also possible to review anonymous individual responses, but this should be approached with extreme caution and where there is a real material need. See Contract/Agreement.
-* The results and insights should be used to encourage conversations and insights. These should lead to improvements in the work and how the work is worked, as well as working environment. If you keep running the Health Check and nothing changes, or actions don't flow from it - stop doing it - it's become Theatre. 
+* Use the results to see hotspots, clusters, constellations, and signals to investigate further. 
+* As you collect more information, graph it to show trends and signals over time.
+* If supported by your Contract/Agreement and there is legimate cause, zoom into anonymous individual responses. This should be approached with extreme caution and where there is a real material need. Beware politics and drama, fear lies down this road... 
+
+## Tips
+* Don't do it once and then never do it again. Do it for a while and learn things, or don't do it at all. A single data point is a dot, two data points are a line, three data points are the beginning of a story.
+* The results and insights should be used to encourage conversations and insights. These should lead to improvements in the work and how the work is worked, as well as the working environment. If you keep running the Health Check and nothing changes, or actions don't flow from it - stop doing it - it's become Theatre. 
+
+
+***
 
 
 # Heroes, Heroics, Leadership, Resiliency and Fragility
