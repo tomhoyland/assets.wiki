@@ -44,6 +44,169 @@ Each question uses the same 4-point scale for responses. This scale has no neutr
 ***
 
 
+# Team Psychological Safety Assessment
+
+## Overview
+This set of 40 questions is designed to assess how psychological safety is perceived within a team, squad, or group that regularly works together.  
+
+Use these questions carefully and wisely. Most importantly, use the insights they reveal to take meaningful action – action that improves the team’s environment and the wider system it operates within.  
+
+When psychological safety is present, people feel more at ease in their work. This supports greater flow, stronger relationships, and more meaningful collaboration. Ideas, feedback, and risks are shared earlier, leading to faster ideation, more effective co-creation, better iteration, and earlier identification of risks and opportunities.
+
+---
+
+## Where the Questions Come From
+These questions are grounded in the work of Amy Edmondson, a leading voice in psychological safety and team performance. Many are drawn directly from her research and insights, particularly:  
+
+* **Project Oxygen** – Google’s exploration into what makes an effective manager and team environment  
+* **Project Aristotle** – Google’s study into team effectiveness and contributors to psychological safety  
+
+The questions act as a proxy – a way of surfacing what’s happening within a team by observing behavioural patterns. When supported and developed, these patterns can strengthen individual performance and deliver better outcomes for the whole team.
+
+---
+
+## Using the Results
+Responses to these questions help teams understand perceptions of psychological safety over time. This understanding should shape how you invest in practices, processes, and behaviours – including how work is designed, how teams support one another, and how they recognise and reinforce what matters.  
+
+---
+
+## Question Format
+The 40 questions are grouped into five core themes:  
+* **Being Inclusive in Decision-Making**  
+* **Being Inclusive in Interpersonal Settings**  
+* **Demonstrating Engagement**  
+* **Showing Confidence and Conviction without Appearing Inflexible**  
+* **Showing Understanding**  
+
+Most questions focus on the individual’s own experience. A smaller number ask for observations of teammates – meaning those they work with regularly in either a permanent squad or a temporary (pop-up) team.
+
+---
+
+## Questions
+
+### Being Inclusive in Decision-Making
+
+| Question |
+|----------|
+| I can explain the reasoning behind my decisions to my teammates. |
+| I can hear my teammates’ ideas without interrupting. |
+| I feel comfortable asking for input, opinions, and feedback. |
+| My teammates can hear my ideas without interrupting. |
+| My teammates can explain their decision-making. |
+| Teammates seek my input, opinions, and feedback. |
+
+---
+
+### Being Inclusive in Interpersonal Settings
+
+| Question |
+|----------|
+| I am approachable and can make time for ad-hoc conversations. |
+| I behave in ways that make teammates feel welcome and included. |
+| I can describe aspects of teammates’ lives outside of work. |
+| I can describe how my teammates like to work and interact. |
+| I feel comfortable expressing thanks for teammates’ contributions. |
+| I feel comfortable sharing how I like to work and interact. |
+| I speak up if others talk negatively about colleagues. |
+| My teammates are approachable and make time for me. |
+| My teammates behave in ways that help me feel welcome. |
+| Teammates express thanks for my contributions. |
+
+---
+
+### Demonstrating Engagement
+
+| Question |
+|----------|
+| I can focus on conversations without distractions. |
+| I feel comfortable asking questions when I don’t know something. |
+| I feel comfortable offering input in conversations. |
+| I feel comfortable supporting my teammates’ contributions. |
+| I show interest in and listen to my teammates. |
+| Teammates show interest in and listen to me. |
+| I feel ad-hoc meetings have clear purpose. |
+| My team supports and represents my work. |
+| Teammates can make their voices heard in meetings. |
+
+---
+
+### Showing Confidence and Conviction (without Inflexibility)
+
+| Question |
+|----------|
+| I can challenge teammates’ ideas constructively. |
+| I can make my voice heard in meetings. |
+| I can represent my team’s work and give credit to others. |
+| I can support teammates in taking balanced risks. |
+| I can share my perspective on work, including failures and learning. |
+| I feel disagreements with teammates are not taken personally. |
+| Team discussions include everyone and stay focused. |
+| My teammates constructively challenge my ideas. |
+| My teammates share their perspectives, including failures and learning. |
+
+---
+
+### Showing Understanding
+
+| Question |
+|----------|
+| I feel comfortable checking my understanding of teammates’ input. |
+| My teammates’ facial expressions are positive during interactions. |
+| We focus on how and why something happened, not who was involved. |
+| My teammates confirm their understanding of my points. |
+
+---
+
+## Response Scale
+Each question uses the same 4-point scale:  
+1. **Not at all**  
+2. **Not very often**  
+3. **Often**  
+4. **Consistently**  
+
+This scale is intentionally asymmetrical – there’s no neutral midpoint. Neutral responses provide little actionable insight. The scale is designed to reveal gaps (1–2) or strengths (3–4), helping teams focus on actionable outcomes.
+
+---
+
+## How to Gather and Analyse Responses
+* Use a simple survey tool (e.g., Microsoft Forms) to make participation easy and anonymous.  
+* Keep all responses anonymous.  
+* Record the date of each survey round.  
+* Share the survey regularly but at a meaningful cadence.  
+* Prioritise time for teams to reflect on results and take action – without this, the exercise risks becoming theatre.  
+* Aggregate results and plot them over time. Use at least three rounds to start building a meaningful story from the data.  
+
+> **Key insight:** A single data point is a dot. Two points are a line. Three or more points tell a story.  
+
+---
+
+## Notes and Cautions
+* Agree a clear purpose for this assessment: what it is, what it isn’t, and how it will and won’t be used.  
+* Ensure psychological safety is present before you assess psychological safety. Use caution in environments where trust is low or politics are high.  
+* Keep responses anonymous – and explicitly agree this with the team.  
+* Be transparent about how results will be shared, displayed, and used.  
+* Avoid surveying too frequently; survey fatigue will damage engagement and the quality of data.  
+* Use aggregated data to highlight trends, not to single out individuals.  
+* If you ever need to explore individual responses, do so cautiously and only with legitimate cause. Fear and mistrust quickly undermine this work.  
+* Facilitation matters: the questions are only useful if they spark constructive conversations and lead to positive change.  
+
+---
+
+## Conclusions and Direction
+Share results openly. Invite curiosity. Use insights to design experiments, shape improvements, and create a stronger, safer working environment.  
+
+---
+
+## References and Sources
+* Google re:Work – Teams (2021)  
+* Edmondson, A. (1999). *Psychological Safety and Learning Behavior in Work Teams*. Administrative Science Quarterly  
+* Edmondson, A., & Lei, Z. (2014). *Psychological Safety: The History, Renaissance, and Future of an Interpersonal Construct*. Annual Review of Organizational Psychology and Organizational Behavior  
+* Goman, C. K. (2011). *The Silent Language of Leaders: How Body Language Can Help – or Hurt – How You Lead*. Jossey-Bass  
+
+
+***
+
+
 # Heroes, Heroics, Leadership, Resiliency and Fragility
 *Adapted from a long Slack conversation on sustainable cultures.*
 
